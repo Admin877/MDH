@@ -8,7 +8,7 @@ enter player name here
 
 
 // 5/5
->> Owners > Higher+Admin+Staff+VIP
+>> Owners > Higher+Admin+Staff+VIP+TAG_OWNER
 ƬɦɛǤʊǟʀɖɨǟռ
 ΤʀɩρʟëΤëʀʀοʀɩֆʍ
 ༒ʍя ֆʍ༒
@@ -16,12 +16,12 @@ Sovereign Dusk
 
 
 // 11/10
->> Administrators > Admin+Staff+VIP
+>> Administrators > Admin+Staff+VIP+TAG_ADMIN
 ﹆ᴄɪɴɴᴀᴄяᴇᴀᴍᴇ'ღ
 ˗ˏˋʚEmmy FRɞˎˊ˗
 
 // 10/15
->> Mods > Staff+VIP
+>> Mods > Staff+VIP+TAG_MOD
 
 
 >> VIP > VIP
