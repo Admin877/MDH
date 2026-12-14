@@ -12,17 +12,15 @@ enter player name here
 ƬɦɛǤʊǟʀɖɨǟռ
 ΤʀɩρʟëΤëʀʀοʀɩֆʍ
 ༒ʍя ֆʍ༒
-
 ༒ᴛʜᴇ̈ ᴄᴀֆɪɴø༒
 ୨ᴛʜᴇ ᴡᴀᴛᴄʜᴇʀ୧
-
+Sovereign Dusk
 
 
 
 
 // 11/10
 >> Administrators > Higher+Admin+Staff+VIP+TAG_ADMIN
-Sovereign Dusk
 _༒Lady Seraph༒_
 ﹆ᴄɪɴɴᴀᴄяᴇᴀᴍᴇ'ღ
 ˗ˏˋʚEmmy FRɞˎˊ˗
