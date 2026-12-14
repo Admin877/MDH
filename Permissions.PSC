@@ -21,7 +21,7 @@ enter player name here
 
 
 // 11/10
->> Administrators > Admin+Staff+VIP+TAG_ADMIN
+>> Administrators > Higher+Admin+Staff+VIP+TAG_ADMIN
 Sovereign Dusk
 _༒Lady Seraph༒_
 ﹆ᴄɪɴɴᴀᴄяᴇᴀᴍᴇ'ღ
